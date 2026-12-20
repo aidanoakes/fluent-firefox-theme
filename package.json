@@ -1,0 +1,21 @@
+{
+  "name": "fluent-firefox-theme",
+  "version": "0.1.0",
+  "description": "Fluent UI React v9 themes using the Firefox default (Photon/Acorn) light and dark colors",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "generate:latest": "node scripts/generate.mjs main",
+    "build": "tsc"
+  },
+  "peerDependencies": {
+    "@fluentui/react-components": "^9.0.0"
+  },
+  "devDependencies": {
+    "@fluentui/react-components": "^9.0.0",
+    "typescript": "^5.0.0"
+  },
+  "license": "MIT"
+}
